@@ -1,0 +1,98 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f7f7f7;
+}
+
+
+.nav-links {
+    list-style: none;
+}
+
+
+.main-header {
+    background-color: #4CAF50; /* Màu xanh lá cây tươi mát */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.main-nav {
+    display: flex;
+    justify-content: space-between; /* Đẩy logo và links ra hai bên */
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+}
+
+
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+.nav-links {
+    display: flex;
+}
+
+.nav-links li {
+    padding: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px 5px;
+    display: block; /* Giúp padding hoạt động */
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #38763a; /* Màu xanh đậm hơn khi rê chuột */
+    border-radius: 4px;
+}
+
+/* Định dạng Dropdown (Menu con) */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none; /* Mặc định ẩn menu con */
+    position: absolute;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1; /* Đảm bảo menu con nằm trên các nội dung khác */
+    border-radius: 4px;
+    padding: 5px 0;
+}
+
+.dropdown-content li {
+    padding: 0;
+}
+
+.dropdown-content a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+/* Hiển thị Dropdown khi rê chuột vào mục cha */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
